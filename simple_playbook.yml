@@ -1,0 +1,12 @@
+---
+- name: Simple connectivity and message playbook
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Check host connectivity
+      ansible.builtin.ping:
+
+    - name: Print a simple message
+      ansible.builtin.debug:
+        msg: "Hello from a simple Ansible playbook."
