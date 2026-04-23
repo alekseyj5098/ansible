@@ -1,8 +1,10 @@
-- name: My first play
-  hosts: db
+- name: Simple connectivity playbook
+  hosts: all
+  gather_facts: false
   tasks:
-   - name: Ping my hosts
-     ansible.builtin.ping:
-   - name: Print message
-     ansible.builtin.debug:
-       msg: Hello world
+    - name: Ping managed hosts
+      ansible.builtin.ping:
+
+    - name: Print hello message
+      ansible.builtin.debug:
+        msg: "Hello from Ansible"
